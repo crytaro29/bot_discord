@@ -1,0 +1,14 @@
+[
+  {
+    "id": "a0f0c7fa-6a43-4294-97a5-868599876a88",
+    "userId": "1135313353066172446",
+    "channelId": "1395099576515690576",
+    "type": "crypto",
+    "symbol": "btc",
+    "targetPrice": null,
+    "condition": null,
+    "createdAt": "2025-12-07T17:01:29.401Z",
+    "triggered": false,
+    "active": true
+  }
+]
